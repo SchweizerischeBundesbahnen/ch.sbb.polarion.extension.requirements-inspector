@@ -1,5 +1,13 @@
 # Changelog
 
+## [7.0.1](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.requirements-inspector/compare/v7.0.0...v7.0.1) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** update dependency typescript-eslint to v8.75.0 ([#312](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.requirements-inspector/issues/312)) ([a08a472](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.requirements-inspector/commit/a08a472544d95a6c3e2b7cb9223c40a7ce3fee65))
+* update generic to 17.0.4 ([#310](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.requirements-inspector/issues/310)) ([c362581](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.requirements-inspector/commit/c36258195d22202c999dbd813f9ba91d0b9b82b2))
+
 ## [7.0.0](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.requirements-inspector/compare/v6.2.0...v7.0.0) (2026-12-07)
 
 
