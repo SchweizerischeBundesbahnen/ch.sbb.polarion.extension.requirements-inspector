@@ -1,5 +1,14 @@
 # Changelog
 
+## [7.0.2](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.requirements-inspector/compare/v7.0.1...v7.0.2) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @trivago/prettier-plugin-sort-imports to v6.1.0 ([#315](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.requirements-inspector/issues/315)) ([c267996](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.requirements-inspector/commit/c267996bc7dc7afe6b9a27b91701d95be067cd5c))
+* **deps:** update dependency eslint-config-prettier to v10.2.0 ([#317](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.requirements-inspector/issues/317)) ([60ff234](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.requirements-inspector/commit/60ff23403249b26fa5bd2cfbdc0925ac517466e8))
+* **deps:** update dependency vite to v8.4.2 ([#314](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.requirements-inspector/issues/314)) ([217b6c8](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.requirements-inspector/commit/217b6c83b1cd2770656a9c33d59541bf9ecb5fdc))
+
 ## [7.0.1](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.requirements-inspector/compare/v7.0.0...v7.0.1) (2026-12-11)
 
 
